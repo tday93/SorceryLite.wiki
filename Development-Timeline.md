@@ -19,7 +19,10 @@ This timeline is subject to change at any time.
 14. Spell Polish 1
 15. Spell Polish 2
 16. Patchouli Update
-
+17. Release Polishing 1
+18. Release Polishing 2
+19. Release and Bug Fixing
+20. Brainstorming
 
 
 
