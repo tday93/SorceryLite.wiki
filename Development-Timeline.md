@@ -1,0 +1,26 @@
+Development is being broken up into a number of weeks, each focused on a particular aspect of of the mod. 
+These weeks may not map exactly to in-world weeks, but are thought of as roughly 1 work weeks worth of time. 
+
+This rough timeline is subject to change at any time. 
+
+## Timeline
+1. Pre-Iron Spells --DONE--
+2. Iron Spells --IN PROGRESS--
+3. Monolith Updates
+4. Diamond Spells 1
+5. Diamond Spells 2
+7. Initial Patchouli Implementation
+8. Nether Spells 1
+9. Nether Spells 2
+10. Netherite Spells 1
+11. Netherite Spells 2
+12. End Spells 1
+13. End Spells 3
+14. Spell Polish 1
+15. Spell Polish 2
+16. Patchouli Update
+
+
+
+
+
