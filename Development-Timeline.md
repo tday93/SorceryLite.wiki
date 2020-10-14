@@ -1,7 +1,7 @@
 Development is being broken up into a number of weeks, each focused on a particular aspect of of the mod. 
 These weeks may not map exactly to in-world weeks, but are thought of as roughly 1 work weeks worth of time. 
 
-This rough timeline is subject to change at any time. 
+This timeline is subject to change at any time. 
 
 ## Timeline
 1. Pre-Iron Spells --DONE--
