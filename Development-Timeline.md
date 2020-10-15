@@ -5,8 +5,11 @@ This timeline is subject to change at any time.
 
 ## Timeline
 1. Pre-Iron Spells --DONE--
+  * Adding early early game spells
 2. Iron Spells --IN PROGRESS--
+  * Adding early game spells
 3. Monolith Updates
+  * Revamping monoliths
 4. Diamond Spells 1
 5. Diamond Spells 2
 7. Initial Patchouli Implementation
