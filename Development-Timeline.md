@@ -4,18 +4,18 @@ These weeks may not map exactly to in-world weeks, but are thought of as roughly
 This timeline is subject to change at any time. 
 
 ## Timeline
-1. Pre-Iron Spells --DONE--
+**1. Pre-Iron Spells --DONE--**
   * Adding early early game spells
-2. Iron Spells --IN PROGRESS--
+**2. Iron Spells --IN PROGRESS--**
   * Adding early game spells
-3. Monolith Updates
+**3. Monolith Updates**
   * Revamping monoliths
-4. Diamond Spells 1
-5. Diamond Spells 2
-7. Initial Patchouli Implementation
-8. Nether Spells 1
-9. Nether Spells 2
-10. Netherite Spells 1
+**4. Diamond Spells 1**
+**5. Diamond Spells 2**
+**7. Initial Patchouli Implementation**
+**8. Nether Spells 1**
+**9. Nether Spells 2**
+**10. Netherite Spells 1**
 11. Netherite Spells 2
 12. End Spells 1
 13. End Spells 3
