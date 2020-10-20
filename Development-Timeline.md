@@ -13,19 +13,20 @@ This timeline is subject to change at any time.
 4. Diamond Spells 1
 5. Diamond Spells 2
 7. Initial Patchouli Implementation
-8. Nether Spells 1
-9. Nether Spells 2
-10. Netherite Spells 1
-11. Netherite Spells 2
-12. End Spells 1
-13. End Spells 3
-14. Spell Polish 1
-15. Spell Polish 2
-16. Patchouli Update
-17. Release Polishing 1
-18. Release Polishing 2
-19. Release and Bug Fixing
-20. Brainstorming
+8. Particle Effect Revamp
+9. Nether Spells 1
+11. Nether Spells 2
+12. Netherite Spells 1
+13. Netherite Spells 2
+14. End Spells 1
+15. End Spells 3
+16. Spell Polish 1
+17. Spell Polish 2
+18. Patchouli Update
+19. Release Polishing 1
+20. Release Polishing 2
+21. Release and Bug Fixing
+22. Brainstorming
 
 
 
