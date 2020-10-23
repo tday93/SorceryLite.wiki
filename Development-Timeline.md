@@ -12,7 +12,8 @@ This timeline is subject to change at any time.
   * Revamping monoliths
 4. Diamond Spells 1
 5. Diamond Spells 2
-7. Initial Patchouli Implementation
+6. Initial Patchouli Implementation
+7. Spellbook bugfix and polishing
 8. Particle Effect Revamp
 9. Nether Spells 1
 11. Nether Spells 2
