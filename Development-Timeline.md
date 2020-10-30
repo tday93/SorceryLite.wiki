@@ -8,26 +8,26 @@ This timeline is subject to change at any time.
   * Adding early early game spells
 2. Iron Spells --DONE--
   * Adding early game spells
-3. Monolith Updates --IN PROGRESS--
+3. Monolith Updates --DONE--
   * Revamping monoliths
 4. Diamond Spells 1
-5. Diamond Spells 2
-6. Initial Patchouli Implementation
+  * Adding diamond tier spells
+5. Initial Patchouli Implementatio
+6. Spell effect polishing + Particle Effect revamp
 7. Spellbook bugfix and polishing
-8. Particle Effect Revamp
-9. Nether Spells 1
-11. Nether Spells 2
-12. Netherite Spells 1
-13. Netherite Spells 2
-14. End Spells 1
-15. End Spells 3
-16. Spell Polish 1
-17. Spell Polish 2
-18. Patchouli Update
-19. Release Polishing 1
-20. Release Polishing 2
-21. Release and Bug Fixing
-22. Brainstorming
+8. Nether Spells 1
+9. Nether Spells 2
+10. Netherite Spells 1
+11. Netherite Spells 2
+12. End Spells 1
+13. End Spells 3
+14. Spell Polish 1
+15. Spell Polish 2
+16. Patchouli Update
+17. Release Polishing 1
+18. Release Polishing 2
+19. Release and Bug Fixing
+20. Brainstorming
 
 
 
