@@ -10,9 +10,9 @@ This timeline is subject to change at any time.
   * Adding early game spells
 3. Monolith Updates --DONE--
   * Revamping monoliths
-4. Diamond Spells 1
+4. Diamond Spells 1 -- DONE --
   * Adding diamond tier spells
-5. Initial Patchouli Implementatio
+5. Initial Patchouli Implementation -- ON HOLD PENDING PATCHOULI UPDATE TO 1.16.3 -- 
 6. Spell effect polishing + Particle Effect revamp
 7. Spellbook bugfix and polishing
 8. Nether Spells 1
