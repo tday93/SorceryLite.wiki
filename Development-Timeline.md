@@ -14,20 +14,23 @@ This timeline is subject to change at any time.
   * Adding diamond tier spells
 5. Initial Patchouli Implementation -- DONE -- 
 6. Spell effect polishing + Particle Effect revamp -- IN PROGRESS --
-7  Spellbook bugfix and polishing
-8. Nether Spells 1
-9. Nether Spells 2
-10. Netherite Spells 1
-11. Netherite Spells 2
-12. End Spells 1
-13. End Spells 3
-14. Spell Polish 1
-15. Spell Polish 2
-16. Patchouli Update
-17. Release Polishing 1
-18. Release Polishing 2
-19. Release and Bug Fixing
-20. Brainstorming
+7. Advanced Crafting Methods
+  * Monolith Array
+  * Wand Cores
+8. Spellbook bugfix and polishing
+9. Nether Spells 1
+10. Nether Spells 2
+11. Netherite Spells 1
+12. Netherite Spells 2
+13. End Spells 1
+14. End Spells 3
+15. Spell Polish 1
+16. Spell Polish 2
+17. Patchouli Update
+18. Release Polishing 1
+19. Release Polishing 2
+20. Release and Bug Fixing
+21. Brainstorming
 
 
 
